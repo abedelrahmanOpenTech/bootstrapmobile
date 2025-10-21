@@ -1,0 +1,22 @@
+{
+  "name": "QApp",
+  "short_name": "QApp",
+  "start_url": "",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "images/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "images/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "background_color": "#03b67aff",
+  "theme_color": "#03b67aff"
+}

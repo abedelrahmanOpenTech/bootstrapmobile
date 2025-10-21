@@ -1,0 +1,2 @@
+# The starting point is index.js, it initiate localization and router
+# routing is defined in router.js, it requires parent folder which is defined in config.js ROOT_PATH
